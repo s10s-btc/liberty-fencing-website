@@ -77,9 +77,9 @@ document.addEventListener('DOMContentLoaded', function() {
     window.addEventListener('scroll', function() {
         const currentScroll = window.pageYOffset;
 
-        if (currentScroll > 100) {
+        if (navbar && currentScroll > 100) {
             navbar.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
-        } else {
+        } else if (navbar) {
             navbar.style.boxShadow = 'none';
         }
 
@@ -150,6 +150,26 @@ document.querySelectorAll('.package-toggle').forEach(btn => {
       btn.textContent = `Hide ${count} sizes`;
     }
   });
+});
+
+// Homepage sticky bar stays hidden until the hero has scrolled away,
+// so it does not cover the first screen or the quote form on load.
+document.addEventListener('DOMContentLoaded', function () {
+    var bar = document.querySelector('.mobile-action-bar');
+    var hero = document.querySelector('.hero');
+    if (!bar || !document.body.classList.contains('home') || !hero) return;
+
+    function syncBar() {
+        var narrow = window.matchMedia('(max-width: 768px)').matches;
+        var past = hero.getBoundingClientRect().bottom < 72;
+        var show = narrow && past;
+        bar.classList.toggle('is-visible', show);
+        document.body.classList.toggle('bar-on', show);
+    }
+
+    syncBar();
+    window.addEventListener('scroll', syncBar, { passive: true });
+    window.addEventListener('resize', syncBar);
 });
 
 // Carousel arrows

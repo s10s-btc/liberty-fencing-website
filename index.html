@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Draw your fence line on a satellite map and see your instant price. Wood privacy, chain-link, vinyl, aluminum. Farmington MO. 5.0★ (47 reviews). Licensed & insured.">
-    <meta name="keywords" content="fencing, fence installation, vinyl fence, chain-link fence, wood fence, wrought iron, Southeast Missouri">
-    <title>Liberty Fencing | See Your Fence Price Before We Knock | SE Missouri</title>
-    <link rel="stylesheet" href="styles.css?v=1789237071">
+    <meta name="description" content="Draw your fence line on a satellite map and see your instant price. Wood privacy, chain-link, vinyl, and aluminum ornamental fencing in Farmington, MO and Southeast Missouri. 5-star rated on Google. 100% recommended on Facebook. Licensed and insured.">
+    <meta name="keywords" content="fencing, fence installation, vinyl fence, chain-link fence, wood fence, aluminum ornamental, farm fencing, Farmington MO, Southeast Missouri">
+    <title>Liberty Fencing | See Your Fence Price Before We Knock | Farmington, MO and Southeast Missouri</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-32.png" type="image/png">
+    <link rel="apple-touch-icon" href="/favicon-180.png">
+    <link rel="stylesheet" href="styles.css?v=1789348801">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="images/hero.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://liberty-fencing.com/">
@@ -17,15 +21,15 @@
     <!-- Open Graph (social sharing) -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://liberty-fencing.com/">
-    <meta property="og:title" content="Liberty Fencing | See Your Fence Price Before We Knock | SE Missouri">
-    <meta property="og:description" content="Draw your fence line on a satellite map and see your instant price. Wood privacy, chain-link, vinyl, aluminum. 5.0★ (47 reviews).">
-    <meta property="og:image" content="https://liberty-fencing.com/images/fence-1.jpg">
+    <meta property="og:title" content="Liberty Fencing | See Your Fence Price Before We Knock | Farmington, MO and Southeast Missouri">
+    <meta property="og:description" content="Draw your fence line on a satellite map and see your instant price in Farmington, MO and Southeast Missouri. 5-star rated on Google. 100% recommended on Facebook.">
+    <meta property="og:image" content="https://liberty-fencing.com/images/hero.jpg">
 
     <!-- LocalBusiness + Service Schema (Google rich snippets) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
+      "@type": "HomeAndConstructionBusiness",
       "@id": "https://liberty-fencing.com/#business",
       "name": "Liberty Fencing",
       "alternateName": "Liberty Fencing Southeast Missouri",
@@ -33,7 +37,7 @@
       "telephone": "+1-573-222-0021",
       "email": "info@liberty-fencing.com",
       "description": "Professional fence installation in Southeast Missouri. See your price before we ever knock on your door. Vinyl, wood, chain-link, aluminum ornamental. Licensed and insured. Owner-run.",
-      "image": "https://liberty-fencing.com/images/fence-1.jpg",
+      "image": "https://liberty-fencing.com/images/hero.jpg",
       "logo": "https://liberty-fencing.com/logo.jpg",
       "priceRange": "$$",
       "currenciesAccepted": "USD",
@@ -61,7 +65,10 @@
         {"@type": "City", "name": "Dexter", "containedInPlace": {"@type": "State", "name": "Missouri"}},
         {"@type": "City", "name": "Fredericktown", "containedInPlace": {"@type": "State", "name": "Missouri"}},
         {"@type": "City", "name": "Ste. Genevieve", "containedInPlace": {"@type": "State", "name": "Missouri"}},
-        {"@type": "City", "name": "Park Hills", "containedInPlace": {"@type": "State", "name": "Missouri"}}
+        {"@type": "City", "name": "Park Hills", "containedInPlace": {"@type": "State", "name": "Missouri"}},
+        {"@type": "AdministrativeArea", "name": "Arcadia Valley"},
+        {"@type": "City", "name": "St. Louis", "containedInPlace": {"@type": "State", "name": "Missouri"}},
+        {"@type": "AdministrativeArea", "name": "Southeast Missouri"}
       ],
       "openingHoursSpecification": [
         {
@@ -85,21 +92,6 @@
         {"@type": "Person", "name": "Ryan Cooper", "jobTitle": "Owner"},
         {"@type": "Person", "name": "Scott Parsons", "jobTitle": "Owner"}
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "47",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-          "author": {"@type": "Person", "name": "Local Homeowner"},
-          "reviewBody": "See Google reviews for verified 5-star feedback from across Southeast Missouri."
-        }
-      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Fencing Services",
@@ -110,12 +102,14 @@
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aluminum Ornamental Fencing", "provider": {"@id": "https://liberty-fencing.com/#business"}}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial Fencing", "url": "https://liberty-fencing.com/commercial.html", "provider": {"@id": "https://liberty-fencing.com/#business"}}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repairs & Gates", "provider": {"@id": "https://liberty-fencing.com/#business"}}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "No-Dig Post Driving", "provider": {"@id": "https://liberty-fencing.com/#business"}}}
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "No-Dig Post Driving", "provider": {"@id": "https://liberty-fencing.com/#business"}}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Farm and Ranch Fencing", "url": "https://liberty-fencing.com/commercial.html#farms", "provider": {"@id": "https://liberty-fencing.com/#business"}}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Liberty Lights", "url": "https://liberty-fencing.com/liberty-lights.html", "provider": {"@id": "https://liberty-fencing.com/#business"}}}
         ]
       },
       "sameAs": [
         "https://www.facebook.com/LibertyFencing.SEMO/",
-        "https://www.instagram.com/liberty_fencing",
+        "https://www.instagram.com/liberty_fencing/",
         "https://g.page/r/CSdGMYGNpoW0EBM"
       ],
       "knowsAbout": [
@@ -125,7 +119,9 @@
         "Wood privacy fencing",
         "Aluminum ornamental fencing",
         "No-dig post driving",
-        "Southeast Missouri"
+        "Southeast Missouri",
+        "Farm and ranch fencing",
+        "Holiday lighting"
       ]
     }
     </script>
@@ -142,9 +138,9 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Liberty Fencing | See Your Fence Price Before We Knock">
-    <meta name="twitter:description" content="Draw your fence line on a satellite map and see your instant price. 5.0★ (47 reviews).">
-    <meta name="twitter:image" content="https://liberty-fencing.com/images/fence-1.jpg">
+    <meta name="twitter:title" content="Liberty Fencing | See Your Fence Price Before We Knock | Farmington, MO and Southeast Missouri">
+    <meta name="twitter:description" content="Draw your fence line on a satellite map and see your instant price in Farmington, MO and Southeast Missouri. 5-star rated on Google. 100% recommended on Facebook.">
+    <meta name="twitter:image" content="https://liberty-fencing.com/images/hero.jpg">
 <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -163,7 +159,7 @@
           "name": "Do you publish your prices? Why?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We publish our per-foot prices because you deserve to know the number before we ever knock on your door. Our fence designer shows live pricing as you draw — no phone call required to get a ballpark. Final pricing confirmed at the on-site walkthrough."
+            "text": "Yes. See the packages on this page, or price your fence with our Build Your Fence tool. You receive your quote within one business day. The final number is confirmed at the on-site walkthrough."
           }
         },
         {
@@ -176,10 +172,10 @@
         },
         {
           "@type": "Question",
-          "name": "What's your warranty?",
+          "name": "Do you offer a warranty?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Workmanship warranty. If our crew's installation fails, we come back and fix it. Period. Materials carry their own manufacturer warranties (varies by material). We tell you exactly what's covered — no fine print."
+            "text": "Yes. Every new fence is backed by a 3-Year Built-Right Workmanship Warranty. If something fails because of how we built it, we come back and make it right, at no charge. Full terms: https://liberty-fencing.com/warranty.html"
           }
         },
         {
@@ -195,7 +191,7 @@
           "name": "What's your service area?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Farmington (home base) and a 60-mile radius covering all of Southeast Missouri: Cape Girardeau, Jackson, Sikeston, Poplar Bluff, Perryville, Dexter, Fredericktown, Ste. Genevieve, Park Hills, and more. If you're not sure you're in range, just call."
+            "text": "Home base is Farmington. We install in Fredericktown, Park Hills, and Arcadia Valley, across Southeast Missouri, including Cape Girardeau, Jackson, Sikeston, Poplar Bluff, Perryville, Dexter, and Ste. Genevieve, and in the St. Louis area. If you're not sure you're in range, call or text (573) 222-0021."
           }
         },
         {
@@ -211,7 +207,7 @@
           "name": "How do I get started?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Three ways: (1) Use our fence designer to draw your fence and see an instant price. (2) Call us at 573-222-0021 — Ryan or Scott will pick up personally. (3) Submit a quote request and we'll call you back within one business day. The on-site walkthrough is free."
+            "text": "Draw the fence in the designer, call or text (573) 222-0021, or send a photo of the project. A firm price comes back within one business day. Ryan or Scott comes out for the free estimate."
           }
         }
       ]
@@ -233,11 +229,10 @@
       ]
     }
     </script>
-<body>
+<body class="home">
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">
-                <img src="logo.jpg" alt="Liberty Fencing" class="logo-img">
+            <a href="#" class="nav-logo"><img src="logo.jpg" alt="Liberty Fencing" class="logo-img">
             </a>
             <ul class="nav-menu">
                 <li><a href="#services">Services</a></li>
@@ -247,10 +242,10 @@
                 <li><a href="#founders">About</a></li>
                 <li><a href="#areas">Service Area</a></li>
                 <li><a href="./commercial.html">Commercial</a></li>
+                <li><a href="./liberty-lights.html">Liberty Lights</a></li>
                 <li><a href="./fence-designer.html" class="btn btn-small btn-primary">Design My Fence</a></li>
             </ul>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <span></span>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu"><span></span>
                 <span></span>
                 <span></span>
             </button>
@@ -259,30 +254,58 @@
 
     <header class="hero">
         <div class="hero-content">
-            <p class="hero-eyebrow">Farmington, Missouri · Licensed & Insured</p>
-            <h1 class="hero-title">See your price before we ever knock on your door.</h1>
-            <p class="hero-subtitle">Draw your fence line on a satellite map of your property. We measure the footage. You see the price. No phone call required to start.</p>
+            <h1 class="hero-title">See your fence price before we knock. Farmington &amp; SEMO.</h1>
+            <ul class="trust-row">
+                <li><a href="#reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.2 4.7 5.2.6-3.8 3.5 1 5.1L12 15.2 7.4 17.5l1-5.1L4.6 8.9l5.2-.6L12 3.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>5-star rated on Google</a></li>
+                <li><a href="#reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11.2l2.2 2.2 5-5.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>100% recommended on Facebook</a></li>
+                <li><a href="warranty.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 2.6v5.6c0 4-2.7 6.9-7 8.3-4.3-1.4-7-4.3-7-8.3V6.1l7-2.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>3-Year Built-Right Warranty</a></li>
+                <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 8.5c0-1.6 2.2-2.8 5-2.8s5 1.2 5 2.8-2.2 2.5-5 2.5-5 1.1-5 2.7 2.2 2.8 5 2.8 5-1.2 5-2.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>$1M insured</span></li>
+            </ul>
+            <p class="hero-subtitle">Text a photo, get a firm price within one business day.</p>
             <div class="hero-cta">
-                <a href="./fence-designer.html" class="btn btn-primary btn-large">
-                    <span class="map-icon">🗺️</span> Design My Fence
-                </a>
-                <a href="tel:573-222-0021" class="btn btn-secondary btn-large">
-                    <span class="phone-icon">📞</span> 573-222-0021
-                </a>
-            </div>
-            <p class="hero-mini-trust">No pressure. No spam. We publish our prices because you deserve to know the number before we pick up the phone.</p>
-            <div class="hero-testimonial">
-                <div class="stars">★★★★★</div>
-                "Liberty Fencing installed our chain-link fence and it looks fantastic. They came back to wipe down the fence when they were done — that's the kind of detail that makes the difference."
-                <div class="author">— Verified Google Review, Farmington MO</div>
-            </div>
-            <div class="hero-badges">
-                <span class="badge">✓ Licensed & Insured</span>
-                <span class="badge">✓ Local Business</span>
-                <span class="badge">✓ Quality Guaranteed</span>
+                <a href="./fence-designer.html" class="btn btn-primary btn-large">Design My Fence</a>
+                <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A" class="btn btn-secondary btn-large">Text Us a Photo</a>
             </div>
         </div>
     </header>
+
+    <section class="quick-quote-section" id="quick-quote-section">
+        <form id="quick-quote" class="quick-quote">
+            <h2>Quick quote</h2>
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="qq-name">Name</label>
+                    <input id="qq-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                    <label for="qq-phone">Phone</label>
+                    <input id="qq-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="qq-need">What do you need?</label>
+                    <select id="qq-need" name="need" required>
+                        <option value="">Choose one</option>
+                        <option>Wood privacy</option>
+                        <option>Vinyl</option>
+                        <option>Aluminum</option>
+                        <option>Chain-link</option>
+                        <option>Farm &amp; Ranch</option>
+                        <option>Commercial</option>
+                        <option>Repair</option>
+                        <option>Liberty Lights</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="qq-town">Town (optional)</label>
+                    <input id="qq-town" name="town" type="text" autocomplete="address-level2">
+                </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Send my quote request</button>
+            <p id="qq-status" class="quote-status" role="status"></p>
+        </form>
+    </section>
 
 
     <!-- 3-step process — moves from security page to homepage -->
@@ -293,8 +316,8 @@
             <div class="process-grid">
                 <div class="process-step">
                     <div class="process-number">1</div>
-                    <h3>Call back in one business day</h3>
-                    <p>You call or submit a design. Ryan or Scott calls you back personally — usually same day, always within 24 hours. No call center, no script.</p>
+                    <h3>Back within one business day</h3>
+                    <p>Call, text, or send a design. We get back to you within one business day, and Ryan or Scott comes out for a free on-site estimate.</p>
                 </div>
                 <div class="process-step">
                     <div class="process-number">2</div>
@@ -303,7 +326,7 @@
                 </div>
                 <div class="process-step">
                     <div class="process-number">3</div>
-                    <h3>Itemized quote in 24 hours</h3>
+                    <h3>Receive your quote within one business day</h3>
                     <p>Easy and simple. The number, the scope, the timeline — in writing.</p>
                 </div>
                 <div class="process-step">
@@ -320,146 +343,127 @@
     <!-- Founders section — Ryan + Scott -->
     
     <!-- The Team — honest about who answers phones vs who runs installs -->
-    <section class="section founders-section" id="founders">
+    <section class="section founders-section section-editorial" id="founders">
         <div class="container">
-            <h2 class="section-title">Built by Ryan & Scott. Run by our team.</h2>
-            <p class="section-subtitle">Liberty Fencing isn't a call center. When you call, you'll talk to Ian. When we install, Ryan or Scott will be on your property.</p>
+            <h2 class="section-title">Built and run by Ryan &amp; Scott.</h2>
+            <p class="section-subtitle">Liberty Fencing isn't a call center. When you call, you'll talk to Ryan or Scott. When we install, Ryan or Scott will be on your property.</p>
+            <!-- Portrait swap: put <img src="images/team-ryan.jpg" alt="Ryan Cooper"> (and team-scott.jpg) inside the matching .portrait. The monogram sits underneath the photo. -->
             <div class="founders-grid">
 
                 <div class="founder-card">
-                    <div class="founder-photo-placeholder">RYAN</div>
+                    <div class="portrait" data-photo="images/team-ryan.jpg"><span class="monogram">RC</span></div>
                     <h3>Ryan Cooper</h3>
-                    <p class="founder-role">Co-owner · Sales · Operations</p>
+                    <p class="founder-role">Co-owner, sales and operations</p>
                     <p>Ryan's on every install with the crew. He's the one operating the post driver on your property.</p>
                 </div>
 
                 <div class="founder-card">
-                    <div class="founder-photo-placeholder">SCOTT</div>
+                    <div class="portrait" data-photo="images/team-scott.jpg"><span class="monogram">SP</span></div>
                     <h3>Scott Parsons</h3>
-                    <p class="founder-role">Co-owner · Sales · Invoicing</p>
+                    <p class="founder-role">Co-owner, sales and invoicing</p>
                     <p>Scott handles the business side and invoicing. He's on install days too — running the second post driver or the level.</p>
                 </div>
 
-                <div class="founder-card">
-                    <div class="founder-photo-placeholder">IAN</div>
-                    <h3>Ian</h3>
-                    <p class="founder-role">Sales · First call you'll get</p>
-                    <p>When you call or submit a design, Ian's your guy. He'll get you on the schedule for a free walkthrough with Ryan or Scott.</p>
-                </div>
-
-                <div class="founder-card">
-                    <div class="founder-photo-placeholder">DAWSON</div>
-                    <h3>Dawson</h3>
-                    <p class="founder-role">Crew Lead · Install specialist</p>
-                    <p>Lead installer on most jobs. Works with Ryan or Scott on every fence we build. The detail guy.</p>
-                </div>
-
             </div>
-            <p class="founders-cta-line">📞 Call <a href="tel:573-222-0021"><strong>(573) 222-0021</strong></a> — Ian picks up. Or submit a design and he'll get back to you within one business day.</p>
+            <p class="founders-cta-line">Call or text <a href="tel:+15732220021"><strong>(573) 222-0021</strong></a>. Or submit a design and we'll get back to you within one business day.</p>
         </div>
     </section>
 
 
 
-<!-- Payment methods — including Bitcoin -->
-    <section class="section payment-section">
-        <div class="container">
-            <h2 class="section-title">We accept what works for you</h2>
-            <p class="section-subtitle">Pay by card, check, or Bitcoin (⚡ Lightning accepted). Your statement will show "Bitcoin Ranch LLC" — that's us.</p>
-        </div>
-    </section>
-
-
-
-    <main>
+<main>
         
     <!-- Our Fence Work — services with real project photos -->
-    <section class="section section-alt" id="services">
+    <section class="section section-alt section-editorial" id="services">
         <div class="container">
             <h2 class="section-title">Our fence work</h2>
             <p class="section-subtitle">Real projects. Real prices. Built by the owners, not subcontractors.</p>
 
             <div class="services-photos-grid">
-                <a href="chain-link-fence-farmington-mo.html" class="service-photo-card">
-                    <picture>
-                        <source srcset="images/fence-8.webp" type="image/webp">
-                        <img src="images/fence-8.jpg" alt="Chain-link fence installation in Farmington MO" loading="lazy">
+                <a href="chain-link-fence-farmington-mo.html" class="service-photo-card"><picture>
+                        <source srcset="images/crew-chainlink.webp" type="image/webp">
+                        <img src="images/crew-chainlink.jpg" alt="Liberty Fencing crew member walking a black chain-link fence" loading="lazy" style="object-position:center 18%">
                     </picture>
                     <div class="service-photo-overlay">
-                        <span class="service-photo-icon">🔗</span>
                         <h3>Chain-Link Fencing</h3>
-                        <p>Affordable, secure, versatile. From $22/LF.</p>
+                        <p>Affordable, secure, versatile. See packages.</p>
                         <span class="service-photo-link">See chain-link projects →</span>
                     </div>
                 </a>
 
-                <a href="wood-privacy-fence-farmington-mo.html" class="service-photo-card">
-                    <picture>
+                <a href="wood-privacy-fence-farmington-mo.html" class="service-photo-card"><picture>
                         <source srcset="images/fence-1.webp" type="image/webp">
-                        <img src="images/fence-1.jpg" alt="Wood privacy fence installation in Farmington MO" loading="lazy">
+                        <img src="images/fence-1.jpg" alt="Wood privacy fence installed by Liberty Fencing" loading="lazy">
                     </picture>
                     <div class="service-photo-overlay">
-                        <span class="service-photo-icon">🌲</span>
                         <h3>Wood Privacy Fencing</h3>
-                        <p>Treated pine or cedar. No-dig install. From $32/LF.</p>
+                        <p>Treated pine or cedar. No-dig install. See packages.</p>
                         <span class="service-photo-link">See wood projects →</span>
                     </div>
                 </a>
 
-                <a href="vinyl-fence-farmington-mo.html" class="service-photo-card">
-                    <picture>
-                        <source srcset="images/fence-1.webp" type="image/webp">
-                        <img src="images/fence-1.jpg" alt="Vinyl privacy fence installation in Farmington MO" loading="lazy">
+                <a href="vinyl-fence-farmington-mo.html" class="service-photo-card"><picture>
+                        <source srcset="images/vinyl-card.webp" type="image/webp">
+                        <img src="images/vinyl-card.jpg" alt="White vinyl privacy gate installed by Liberty Fencing" loading="lazy" style="object-position:center 40%">
                     </picture>
                     <div class="service-photo-overlay">
-                        <span class="service-photo-icon">🏠</span>
                         <h3>Vinyl Privacy Fencing</h3>
-                        <p>Zero maintenance. Manufacturer warranty. From $87/LF.</p>
+                        <p>Zero maintenance. Manufacturer warranty. See packages.</p>
                         <span class="service-photo-link">See vinyl projects →</span>
                     </div>
                 </a>
 
-                <a href="aluminum-fence-farmington-mo.html" class="service-photo-card">
-                    <picture>
-                        <source srcset="images/fence-13.webp" type="image/webp">
-                        <img src="images/fence-13.jpg" alt="Aluminum ornamental fence installation in Farmington MO" loading="lazy">
+                <a href="aluminum-fence-farmington-mo.html" class="service-photo-card"><picture>
+                        <source srcset="images/ornamental-home.webp" type="image/webp">
+                        <img src="images/ornamental-home.jpg" alt="Black ornamental aluminum fence installed by Liberty Fencing at a brick home" loading="lazy" style="object-position:center 62%">
                     </picture>
                     <div class="service-photo-overlay">
-                        <span class="service-photo-icon">⚜️</span>
                         <h3>Aluminum Ornamental</h3>
-                        <p>Manufacturer warranty. From $59/LF.</p>
+                        <p>Manufacturer warranty. See packages.</p>
                         <span class="service-photo-link">See aluminum projects →</span>
                     </div>
                 </a>
 
-                <a href="#quote" class="service-photo-card">
-                    <picture>
-                        <source srcset="images/fence-2.webp" type="image/webp">
-                        <img src="images/fence-2.jpg" alt="Custom wood fence with walk gate installation in Cape Girardeau MO" loading="lazy">
+                <a href="commercial.html#farms" class="service-photo-card"><picture>
+                        <source srcset="images/ranch-rail-sign.webp" type="image/webp">
+                        <img src="images/ranch-rail-sign.jpg" alt="White three-rail ranch fence installed by Liberty Fencing" loading="lazy">
                     </picture>
                     <div class="service-photo-overlay">
-                        <span class="service-photo-icon">🔧</span>
-                        <h3>Repairs & Gates</h3>
+                        <h3>Farm &amp; Ranch</h3>
+                        <p>Livestock containment, equipment security, and property-line fencing.</p>
+                        <span class="service-photo-link">See farm &amp; ranch fencing →</span>
+                    </div>
+                </a>
+
+                <a href="commercial.html" class="service-photo-card"><picture>
+                        <source srcset="images/chainlink-commercial.webp" type="image/webp">
+                        <img src="images/chainlink-commercial.jpg" alt="Black chain-link fence installed by Liberty Fencing at a commercial lot" loading="lazy">
+                    </picture>
+                    <div class="service-photo-overlay">
+                        <h3>Commercial Security</h3>
+                        <p>Chain-link, barbed wire, and gates for commercial perimeters.</p>
+                        <span class="service-photo-link">See commercial security →</span>
+                    </div>
+                </a>
+
+                <a href="#quote" class="service-photo-card service-photo-card--plain"><div class="service-photo-overlay">
+                        <h3>Repairs &amp; Gates</h3>
                         <p>Expert repairs. Single & double gates. Maintenance.</p>
                         <span class="service-photo-link">Get a repair quote →</span>
                     </div>
                 </a>
             </div>
-        </div>
-    </section>
 
-<!-- Packages Carousel — fence shopping made easy -->
-    <section class="section packages-section" id="packages">
-        <div class="container">
-            <h2 class="section-title">Popular fence packages</h2>
+            <div class="packages-block" id="packages">
+            <h3>Popular fence packages</h3>
             <p class="section-subtitle">Pre-priced bundles. Click any package to see sizing options.</p>
 
             <div class="packages-carousel">
                 <button class="carousel-arrow carousel-arrow-left" aria-label="Previous package">‹</button>
                 <div class="packages-track">
 
-                    <article class="package-card" data-category="chain-link">
-                        <div class="package-icon" style="background:#95a5a6;">🔗</div>
+                    <article class="package-card has-photo" data-category="chain-link">
+                        <img class="package-photo" src="images/crew-chainlink.jpg" alt="Liberty Fencing crew member walking a black chain-link fence" width="750" height="420" loading="lazy" style="object-position:center 18%">
                         <h3>Chain-Link 4 ft</h3>
                         <p class="package-tagline">Most affordable. Galvanized or black vinyl-coated.</p>
                         <p class="package-starts">Starts at <strong>$4,000</strong></p>
@@ -483,8 +487,8 @@
                         </div>
                     </article>
 
-                    <article class="package-card" data-category="aluminum">
-                        <div class="package-icon" style="background:#2980b9;">✨</div>
+                    <article class="package-card has-photo" data-category="aluminum">
+                        <img class="package-photo" src="images/ornamental-home.jpg" alt="Black ornamental aluminum fence installed by Liberty Fencing at a brick home" width="900" height="500" loading="lazy" style="object-position:center 62%">
                         <h3>Ornamental Aluminum</h3>
                         <p class="package-tagline">Architectural look. Never paint, no rust. Manufacturer warranty.</p>
                         <p class="package-starts">Starts at <strong>$8,500</strong></p>
@@ -504,7 +508,7 @@
                     </article>
 
                     <article class="package-card" data-category="wood-pine">
-                        <div class="package-icon" style="background:#8b4513;">🌲</div>
+                        <div class="package-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V10l3-3 3 3v10M13 20V10l3-3 3 3v10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
                         <h3>Wood Privacy 6 ft</h3>
                         <p class="package-tagline">Treated pine. Engine-driven posts, no-dig install. Most popular.</p>
                         <p class="package-starts">Starts at <strong>$5,500</strong></p>
@@ -528,8 +532,8 @@
                         </div>
                     </article>
 
-                    <article class="package-card" data-category="vinyl">
-                        <div class="package-icon" style="background:#27ae60;">🏠</div>
+                    <article class="package-card has-photo" data-category="vinyl">
+                        <img class="package-photo" src="images/vinyl-card.jpg" alt="White vinyl privacy gate installed by Liberty Fencing" width="900" height="500" loading="lazy" style="object-position:center 40%">
                         <h3>Vinyl Privacy 6 ft</h3>
                         <p class="package-tagline">Zero maintenance. Premium white. Manufacturer warranty.</p>
                         <p class="package-starts">Starts at <strong>$14,000</strong></p>
@@ -552,198 +556,95 @@
                 <button class="carousel-arrow carousel-arrow-right" aria-label="Next package">›</button>
             </div>
 
-            <p class="packages-footnote">All prices are ballpark estimates for our area. Final pricing confirmed at your free on-site walkthrough. <a href="./fence-designer.html">Design your own →</a></p>
+            <p class="packages-footnote">All prices are ballpark estimates for our area. Final pricing confirmed at your free on-site walkthrough. <a href="./fence-designer.html">Open the designer</a></p>
+            </div>
         </div>
     </section>
 
 
-<section id="gallery" class="section section-alt">
+<section id="gallery" class="section section-editorial">
             <div class="container">
-                <h2 class="section-title">Our Work</h2>
-                <p class="section-subtitle">Quality fencing projects across Southeast Missouri</p>
+                <h2 class="section-title">Selected work</h2>
+                <p class="section-subtitle">Recent Liberty Fencing jobs.</p>
                 <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-1.webp" type="image/webp">
-        <img src="images/fence-1.jpg" alt="Wood privacy fence installation in Farmington MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Wood Privacy Fence</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-2.webp" type="image/webp">
-        <img src="images/fence-2.jpg" alt="Custom wood fence with walk gate in Cape Girardeau MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Custom Wood Fence</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-3.webp" type="image/webp">
-        <img src="images/fence-3.jpg" alt="Wood fence double gate in Jackson MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Wood Fence with Gate</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-4.webp" type="image/webp">
-        <img src="images/fence-4.jpg" alt="Farm fencing with wire mesh in Ste. Genevieve MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Farm & Ranch Fencing</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-5.webp" type="image/webp">
-        <img src="images/fence-5.jpg" alt="Split rail fence with wire mesh in Poplar Bluff MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Split Rail with Wire</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-6.webp" type="image/webp">
-        <img src="images/fence-6.jpg" alt="Farm entrance fencing in Dexter MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Farm Entrance</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-7.webp" type="image/webp">
-        <img src="images/fence-7.jpg" alt="Ranch fencing installation in Fredericktown MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Ranch Fencing</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-8.webp" type="image/webp">
-        <img src="images/fence-8.jpg" alt="Chain-link fence installation in Park Hills MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Chain-Link Installation</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-9.webp" type="image/webp">
-        <img src="images/fence-9.jpg" alt="Chain-link fence detail in Sikeston MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Chain-Link Detail</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-10.webp" type="image/webp">
-        <img src="images/fence-10.jpg" alt="Crew installing chain-link fence in Perryville MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Professional Installation</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-11.webp" type="image/webp">
-        <img src="images/fence-11.jpg" alt="Commercial security fence with barbed wire in Cape Girardeau MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Security Fencing</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-12.webp" type="image/webp">
-        <img src="images/fence-12.jpg" alt="Commercial security gate installation in Farmington MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Commercial Security Gate</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-13.webp" type="image/webp">
-        <img src="images/fence-13.jpg" alt="Industrial security fence installation in SE Missouri" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Industrial Security</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-14.webp" type="image/webp">
-        <img src="images/fence-14.jpg" alt="Commercial security fence with barbed wire in Cape Girardeau MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Barbed Wire Security</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <picture>
-        <source srcset="images/fence-15.webp" type="image/webp">
-        <img src="images/fence-15.jpg" alt="Chain-link fence base detail in Farmington MO" loading="lazy">
-      </picture>
-                        <div class="gallery-overlay">
-                            <span>Quality Chain-Link Work</span>
-                        </div>
-                    </div>
+                    <div class="gallery-item"><picture><source srcset="images/aluminum-pasture.webp" type="image/webp"><img src="images/aluminum-pasture.jpg" alt="Black aluminum fence installed by Liberty Fencing along a sunny pasture" width="900" height="600" loading="lazy"></picture><div class="gallery-overlay"><span>Aluminum pasture</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/ornamental-home.webp" type="image/webp"><img src="images/ornamental-home.jpg" alt="Black ornamental aluminum fence installed by Liberty Fencing at a brick home" width="900" height="600" loading="lazy" style="object-position:center 60%"></picture><div class="gallery-overlay"><span>Ornamental aluminum</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/vinyl-card.webp" type="image/webp"><img src="images/vinyl-card.jpg" alt="White vinyl privacy gate installed by Liberty Fencing" width="900" height="600" loading="lazy" style="object-position:center 40%"></picture><div class="gallery-overlay"><span>Vinyl gate</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/vinyl-run.webp" type="image/webp"><img src="images/vinyl-run.jpg" alt="White vinyl privacy fence installed by Liberty Fencing" width="900" height="600" loading="lazy"></picture><div class="gallery-overlay"><span>Vinyl privacy</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/ranch-rail-sign.webp" type="image/webp"><img src="images/ranch-rail-sign.jpg" alt="White three-rail ranch fence installed by Liberty Fencing" width="1200" height="800" loading="lazy"></picture><div class="gallery-overlay"><span>Ranch rail</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/white-rail.webp" type="image/webp"><img src="images/white-rail.jpg" alt="White rail fence installed by Liberty Fencing" width="900" height="600" loading="lazy"></picture><div class="gallery-overlay"><span>White rail</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/chainlink-commercial.webp" type="image/webp"><img src="images/chainlink-commercial.jpg" alt="Black chain-link fence installed by Liberty Fencing at a commercial lot" width="1200" height="800" loading="lazy"></picture><div class="gallery-overlay"><span>Commercial chain-link</span></div></div>
+                    <div class="gallery-item"><picture><source srcset="images/crew-chainlink.webp" type="image/webp"><img src="images/crew-chainlink.jpg" alt="Liberty Fencing crew member walking a black chain-link fence" width="750" height="500" loading="lazy" style="object-position:center 18%"></picture><div class="gallery-overlay"><span>Crew on site</span></div></div>
                 </div>
             </div>
         </section>
 
-        <section id="reviews" class="section section-alt">
+        <section id="reviews" class="section section-alt section-editorial">
             <div class="container">
                 <h2 class="section-title">What Our Customers Say</h2>
-                <p class="section-subtitle">Real reviews from real Southeast Missouri homeowners</p>
+                <p class="section-subtitle">5-star rated on Google. 100% recommended on Facebook.</p>
                 <div class="reviews-grid">
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <blockquote class="review-text">"Liberty Fencing brought our vision to life, reworking our front yard and driveway to make it functional for our heavy farm equipment, safe for our 3 dogs to get plenty of exercise, and safer for my family. The attention to detail was appreciated and we could feel the energy ensuring we were 100% satisfied with the process and the finished product!"</blockquote>
-                        <div class="review-author">
-                            <div class="review-name">Justin Arnett</div>
-                            <div class="review-source">Google Review</div>
-                        </div>
-                    </div>
-                    <div class="review-card">
-                        <div class="review-stars">★★★★★</div>
-                        <blockquote class="review-text">"A fence was a must-have when we moved into our home. Ryan was punctual, knowledgeable, and so easy to work with — something we have found to be very rare. Ryan took the time to make sure everything was done right and even came back to wipe down the fence when they were done. We couldn't be happier with the results."</blockquote>
+                        <blockquote class="review-text">"A fence was a must-have when we moved into our home. We are glad we trusted Liberty Fencing to help keep what matters most to us safe. We had a 4' black aluminum fence installed in our yard and on our concrete patio. Ryan was punctual, knowledgeable, and so easy to work with- something we have found to be very rare. Ryan took the time to make sure everything was done right and even came back to wipe down the fence when they were done. We couldn't be happier with the results and would highly recommend Liberty Fencing to anyone looking for quality workmanship and excellent service."</blockquote>
                         <div class="review-author">
                             <div class="review-name">Haley Gallagher</div>
-                            <div class="review-source">Google Review</div>
+                            <div class="review-source">Google review</div>
                         </div>
                     </div>
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <blockquote class="review-text">"Our fence has been transformative to our property. Not only is it beautiful but we no longer fear that our special needs daughter will get out. It honestly feels like an added layer of security all together. The follow up and after care that Liberty Fencing provides is excellent."</blockquote>
+                        <blockquote class="review-text">"Ryan and his crew did a wonderful job!! They were very professional, showed up when they said they were going to and got to work right away. Our fence looks amazing!! My husband and I highly recommend them. Great job guys!!!! Thanks again!!! Lorraine"</blockquote>
                         <div class="review-author">
-                            <div class="review-name">Dale Cooper</div>
-                            <div class="review-source">Google Review</div>
+                            <div class="review-name">Lorraine Lombardi</div>
+                            <div class="review-source">Google review</div>
                         </div>
                     </div>
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <blockquote class="review-text">"These guys were great. Fence done right and in a timely manner. Always available if I had questions. Highly recommend Liberty Fencing!!"</blockquote>
+                        <blockquote class="review-text">"I can't say enough! Communication was beyond great! They had the whole crew here, every one of them were nice and respectful. My fence is fantastic, perfect and everything we wanted and needed. They not only showed up on time for the estimate, but they talked us through everything. There was not one bad thing about this whole experience! Thanks Ryan and guys! And for putting up with us watching! My grandson loved it!!"</blockquote>
                         <div class="review-author">
-                            <div class="review-name">Tray Hodge</div>
-                            <div class="review-source">Google Review</div>
+                            <div class="review-name">Tami D.</div>
+                            <div class="review-source">Google review</div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <blockquote class="review-text">"Great experience from start to finish! They did an excellent job on my project, were professional, and the quality of their work really shows. Couldn't be happier with how everything turned out. Highly recommend!"</blockquote>
+                        <div class="review-author">
+                            <div class="review-name">Jon Matthews</div>
+                            <div class="review-source">Google review</div>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="section-title" style="font-size:1.6rem;margin-top:2.5rem;">Facebook recommendations</h3>
+                <p class="section-subtitle">First names only. 100% recommended on Facebook.</p>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <blockquote class="review-text">"reworking our front yard and driveway to make it functional for our heavy farm equipment, safe for our 3 dogs ... and safer for my family/friends entering/exiting the road!"</blockquote>
+                        <div class="review-author">
+                            <div class="review-name">Justin</div>
+                            <div class="review-source">Facebook recommendation</div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <blockquote class="review-text">"Fence done right and in a timely manner. Always available if I had questions. Highly recommend Liberty Fencing!!"</blockquote>
+                        <div class="review-author">
+                            <div class="review-name">Tray</div>
+                            <div class="review-source">Facebook recommendation</div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <blockquote class="review-text">"Great job, responds quickly and follows up."</blockquote>
+                        <div class="review-author">
+                            <div class="review-name">Jessica</div>
+                            <div class="review-source">Facebook recommendation</div>
                         </div>
                     </div>
                 </div>
                 <div class="reviews-cta">
-                    <span class="reviews-aggregate">⭐ 5.0 on Google (47 reviews)</span>
                     <div class="reviews-cta-buttons">
-                        <a href="https://g.page/r/CSdGMYGNpoW0EBM/review" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Leave Us a Review</a>
-                        <a href="https://g.page/r/CSdGMYGNpoW0EBM" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Read All Reviews</a>
+                        <a href="https://www.google.com/maps/place/Liberty+Fencing/data=!4m2!3m1!1s0x11dc1282f766627:0xb485a68d81314627" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Read all our Google reviews</a>
                     </div>
                 </div>
             </div>
@@ -751,54 +652,15 @@
 
 
 
-        <section id="areas" class="section">
+        <section id="areas" class="section section-editorial section-compact">
             <div class="container">
-                <h2 class="section-title">Service Area</h2>
-                <p class="section-subtitle">Proudly serving Southeast Missouri</p>
-                <div class="areas-content">
-                    <div class="areas-text">
-                        <p>We provide fence installation services throughout the Southeast Missouri region, including:</p>
-                        <div class="areas-grid">
-                            <div class="area-item">
-                                <span class="check">✓</span> Cape Girardeau, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Jackson, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Sikeston, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Poplar Bluff, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Farmington, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Perryville, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Dexter, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Fredericktown, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> Ste. Genevieve, MO
-                            </div>
-                            <div class="area-item">
-                                <span class="check">✓</span> & Surrounding Areas
-                            </div>
-                        </div>
-                        <p class="areas-note">Not sure if we service your area? Give us a call at <a href="tel:573-222-0021">573-222-0021</a> and we'll let you know!</p>
-                    </div>
-                </div>
+                <h2 class="section-title">Service area</h2>
+                <p class="areas-line">Home base is Farmington. We install in Fredericktown, Park Hills, Arcadia Valley, across Southeast Missouri, and in the St. Louis area, including <a href="cape-girardeau-fence-installation.html">Cape Girardeau</a>, <a href="jackson-fence-installation.html">Jackson</a>, <a href="sikeston-fence-installation.html">Sikeston</a>, and <a href="poplar-bluff-fence-installation.html">Poplar Bluff</a>.</p>
             </div>
         </section>
 
-
-        <!-- FAQ Section — addresses objections + boosts SEO -->
-        <section class="section faq-section" id="faq">
+<!-- FAQ Section — addresses objections + boosts SEO -->
+        <section class="section faq-section section-editorial" id="faq">
             <div class="container">
                 <h2 class="section-title">Common questions</h2>
                 <p class="section-subtitle">Straight answers — no sales script.</p>
@@ -815,7 +677,7 @@
                     <details class="faq-item">
                         <summary>Do you publish your prices? Why?</summary>
                         <div class="faq-answer">
-                            <p>Yes. We publish our per-foot prices because you deserve to know the number before we ever knock on your door. Our fence designer shows live pricing as you draw — no phone call required to get a ballpark. Final pricing confirmed at the on-site walkthrough.</p>
+                            <p>Yes. See the <a href="#packages">packages</a>, or <a href="./fence-designer.html">price your fence with our Build Your Fence tool</a>. You receive your quote within one business day. The final number is confirmed at the on-site walkthrough.</p>
                         </div>
                     </details>
                     <details class="faq-item">
@@ -825,9 +687,9 @@
                         </div>
                     </details>
                     <details class="faq-item">
-                        <summary>What's your warranty?</summary>
+                        <summary>Do you offer a warranty?</summary>
                         <div class="faq-answer">
-                            <p>Workmanship warranty. If our crew's installation fails, we come back and fix it. Period. Materials carry their own manufacturer warranties (varies by material). We tell you exactly what's covered — no fine print.</p>
+                            <p>Yes. Every new fence is backed by a 3-Year Built-Right Workmanship Warranty. If something fails because of how we built it, we come back and make it right, at no charge. <a href="warranty.html">Read the full warranty</a>.</p>
                         </div>
                     </details>
                     <details class="faq-item">
@@ -839,7 +701,7 @@
                     <details class="faq-item">
                         <summary>What's your service area?</summary>
                         <div class="faq-answer">
-                            <p>Farmington (home base) and a 60-mile radius covering all of Southeast Missouri: Cape Girardeau, Jackson, Sikeston, Poplar Bluff, Perryville, Dexter, Fredericktown, Ste. Genevieve, Park Hills, and more. If you're not sure you're in range, just call.</p>
+                            <p>Home base is Farmington. We install in Fredericktown, Park Hills, and Arcadia Valley, across Southeast Missouri, including Cape Girardeau, Jackson, Sikeston, Poplar Bluff, Perryville, Dexter, and Ste. Genevieve, and in the St. Louis area. If you're not sure you're in range, call or text (573) 222-0021.</p>
                         </div>
                     </details>
                     <details class="faq-item">
@@ -851,7 +713,7 @@
                     <details class="faq-item">
                         <summary>How do I get started?</summary>
                         <div class="faq-answer">
-                            <p>Three ways: (1) Use our <a href="./fence-designer.html">fence designer</a> to draw your fence and see an instant price. (2) Call us at 573-222-0021 — Ryan or Scott will pick up personally. (3) Submit a quote request and we'll call you back within one business day. The on-site walkthrough is free.</p>
+                            <p>Draw the fence in the <a href="./fence-designer.html">designer</a>, call or text <a href="tel:+15732220021">(573) 222-0021</a>, or send a photo of the project. A firm price comes back within one business day. Ryan or Scott comes out for the free estimate.</p>
                         </div>
                     </details>
                 </div>
@@ -863,33 +725,46 @@
                 <div class="cta-content">
                     <h2>Design Your Fence &amp; Get a Free Estimate</h2>
                     <p>Use our interactive fence designer — draw your fence on a satellite map of your property and see your footage and pricing in real time.</p>
-                    <a href="./fence-designer.html" class="btn btn-primary btn-large">🗺️ Design My Fence Now</a>
-                    <div class="cta-alternative">
-                        <p>Prefer to call? Reach us directly:</p>
-                        <a href="tel:573-222-0021" class="btn btn-secondary btn-large">
-                            <span class="phone-icon">📞</span> 573-222-0021
-                        </a>
-                    </div>
+                    <a href="./fence-designer.html" class="btn btn-primary btn-large">Design My Fence</a>
+                    <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A" class="btn btn-secondary btn-large">Text Us a Photo</a>
+                    <p class="cta-alternative">Or call <a href="tel:+15732220021">(573) 222-0021</a>.</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
+        <footer class="footer">
         <div class="footer-columns">
             <div class="footer-column">
                 <h4>Services</h4>
                 <ul>
-                    <li><a href="#services">Vinyl Privacy</a></li>
-                    <li><a href="#services">Chain-Link</a></li>
-                    <li><a href="#services">Wood Fencing</a></li>
-                    <li><a href="#services">Wrought Iron</a></li>
+                    <li><a href="vinyl-fence-farmington-mo.html">Vinyl Privacy</a></li>
+                    <li><a href="chain-link-fence-farmington-mo.html">Chain-Link</a></li>
+                    <li><a href="wood-privacy-fence-farmington-mo.html">Wood Fencing</a></li>
+                    <li><a href="aluminum-fence-farmington-mo.html">Aluminum Ornamental</a></li>
+                    <li><a href="commercial.html#farms">Farm &amp; Ranch</a></li>
+                    <li><a href="commercial.html">Commercial Security</a></li>
+                    <li><a href="liberty-lights.html">Liberty Lights</a></li>
+                    <li><a href="warranty.html">3-Year Warranty</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Service Area</h4>
+                <ul>
+                    <li><a href="cape-girardeau-fence-installation.html">Cape Girardeau, MO</a></li>
+                    <li><a href="jackson-fence-installation.html">Jackson, MO</a></li>
+                    <li><a href="sikeston-fence-installation.html">Sikeston, MO</a></li>
+                    <li><a href="poplar-bluff-fence-installation.html">Poplar Bluff, MO</a></li>
+                    <li>Farmington, MO</li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h4>Contact</h4>
+                <p class="footer-nap">
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=5943+Busiek+Rd,+Farmington,+MO+63640">5943 Busiek Rd<br>Farmington, MO 63640</a>
+                </p>
                 <ul>
-                    <li><a href="tel:573-222-0021">573-222-0021</a></li>
+                    <li><a href="tel:+15732220021">(573) 222-0021</a></li>
                     <li><a href="mailto:info@liberty-fencing.com">info@liberty-fencing.com</a></li>
                 </ul>
             </div>
@@ -900,15 +775,63 @@
                     <li>Saturday: 8:00 AM - 4:00 PM</li>
                     <li>Sunday: Closed</li>
                 </ul>
-                        <a href="chain-link-fence-farmington-mo.html" class="service-learn-more">Learn more →</a>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Liberty Fencing. All rights reserved.</p>
-            <p class="footer-tagline">Locally owned and operated in Southeast Missouri</p>
+            <p class="footer-tagline">Locally owned and operated in Farmington, MO and Southeast Missouri</p>
         </div>
     </footer>
 
+    <script>
+    (function () {
+      var form = document.getElementById('quick-quote');
+      if (!form) return;
+      var WEBHOOK = 'https://script.google.com/macros/s/AKfycbyZq7_Bf4UFkBo9DHq6-gvr85N7Z-cX_fAT9KJujDpM8Rl6Ir9KfoQx_543Fyx9-vo/exec';
+      var status = document.getElementById('qq-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('qq-name').value.trim();
+        var phone = document.getElementById('qq-phone').value.trim();
+        var need = document.getElementById('qq-need').value;
+        var town = document.getElementById('qq-town').value.trim();
+        var btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        status.className = 'quote-status';
+        status.textContent = 'Sending…';
+        var payload = {
+          name: name,
+          phone: phone,
+          email: '',
+          source: 'homepage_quote',
+          urgency: 'standard',
+          service_requested: need,
+          description: 'Homepage quick quote. Need: ' + need + '. Town: ' + (town || 'not given') + '.',
+          estimated_value: ''
+        };
+        fetch(WEBHOOK, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify(payload)
+        }).then(function () {
+          status.className = 'quote-status ok';
+          status.textContent = 'Got it, ' + name.split(' ')[0] + '. We will get back to you within one business day.';
+          form.reset();
+        }).catch(function () {
+          status.className = 'quote-status err';
+          status.innerHTML = 'That did not send. Call or text <a href="tel:+15732220021">(573) 222-0021</a>, or <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">text a photo</a>.';
+        }).finally(function () {
+          btn.disabled = false;
+        });
+      });
+    })();
+    </script>
     <script src="script.js"></script>
+    <nav class="mobile-action-bar" aria-label="Quick actions">
+        <a class="bar-call" href="tel:+15732220021">Call</a>
+        <a class="bar-text" href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">Text a Photo</a>
+        <a class="bar-design" href="fence-designer.html">Design My Fence</a>
+    </nav>
 </body>
 </html>

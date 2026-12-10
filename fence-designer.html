@@ -27,11 +27,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-32.png" type="image/png">
+    <link rel="apple-touch-icon" href="/favicon-180.png">
+    
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Design Your Fence | Liberty Fencing</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1789237275">
+  <title>Design Your Fence and See Instant Price | Liberty Fencing | Farmington, MO and Southeast Missouri</title>
+  <meta name="description" content="Draw your fence line on a satellite map and see your instant price in Farmington, MO and Southeast Missouri. Wood privacy, chain-link, vinyl, and aluminum ornamental. Free on-site walkthrough.">
+  <meta name="keywords" content="fence designer, fence estimate, fence quote tool, satellite fence map, instant fence price, Farmington MO, Southeast Missouri">
+  <link rel="canonical" href="https://liberty-fencing.com/fence-designer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://liberty-fencing.com/fence-designer.html">
+  <meta property="og:title" content="Design Your Fence and See Instant Price | Liberty Fencing | Farmington, MO and Southeast Missouri">
+  <meta property="og:description" content="Draw your fence line on a satellite map and see your instant price in Farmington, MO and Southeast Missouri.">
+  <meta property="og:image" content="https://liberty-fencing.com/images/fence-1.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=1789341001">
   <style>
     :root {
       --primary: #1a1a1a;
@@ -710,7 +722,9 @@
     @media (max-width: 640px) {
       :root { --panel-w: 0px; }
 
-      #map { left: 0; }
+      #map { left: 0; bottom: calc(64px + env(safe-area-inset-bottom)); }
+
+      #mobile-toggle { bottom: calc(80px + env(safe-area-inset-bottom)); }
 
       #search-bar {
         top: 8px;
@@ -722,6 +736,7 @@
 
       #panel {
         top: auto;
+        bottom: calc(64px + env(safe-area-inset-bottom));
         left: 0; right: 0;
         width: 100%;
         height: auto;
@@ -742,7 +757,20 @@
 
       #mode-toolbar { grid-template-columns: repeat(3, 1fr); }
     }
-  </style>
+  
+    .designer-footer {
+      flex-shrink: 0;
+      padding: 8px 12px 10px;
+      border-top: 1px solid var(--panel-border);
+      font-size: 0.68rem;
+      line-height: 1.45;
+      color: var(--text-light);
+      text-align: center;
+      background: #fafafa;
+    }
+    .designer-footer a { color: var(--primary); text-decoration: none; }
+    .designer-footer a:hover { color: var(--accent-dark); }
+</style>
 
 
     <!-- Google Analytics (gtag.js) -->
@@ -753,12 +781,144 @@
       gtag('js', new Date());
       gtag('config', 'G-PLACEHOLDER-LF');
     </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": "https://liberty-fencing.com/#business",
+  "name": "Liberty Fencing",
+  "url": "https://liberty-fencing.com/",
+  "telephone": "+1-573-222-0021",
+  "email": "info@liberty-fencing.com",
+  "sameAs": ["https://www.facebook.com/LibertyFencing.SEMO/","https://www.instagram.com/liberty_fencing/"],
+  "image": "https://liberty-fencing.com/logo.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5943 Busiek Rd",
+    "addressLocality": "Farmington",
+    "addressRegion": "MO",
+    "postalCode": "63640",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.7809,
+    "longitude": -90.4218
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "16:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Farmington",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Cape Girardeau",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Jackson",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Sikeston",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Poplar Bluff",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Perryville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Dexter",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Fredericktown",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Ste. Genevieve",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Park Hills",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Missouri"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Southeast Missouri"
+    }
+  ]
+}
+    </script>
 </head>
 <body>
     <!-- Crawlable SEO intro + BIG SEARCH BAR (the main entry point) -->
     <section class="designer-hero">
         <div class="container">
-            <h1 class="designer-hero-title">Design your fence. See your price.</h1>
+            <h1 class="designer-hero-title">Design your fence in Farmington, MO and Southeast Missouri. See your price.</h1>
             <p class="designer-hero-sub">Enter your property address to start drawing your fence line on the satellite map.</p>
 
             <!-- HERO SEARCH BAR — the main CTA -->
@@ -770,14 +930,14 @@
                 <input id="designer-hero-input" type="text" placeholder="Enter your property address…" autocomplete="off">
                 <button id="designer-hero-btn">Find My Property</button>
             </div>
-            <p class="designer-hero-trust">No phone call required · Free on-site walkthrough · Itemized quote in 24 hours</p>
+            <p class="designer-hero-trust">No phone call required · Free on-site walkthrough · Quote within one business day</p>
 
             <!-- Inline trust pills (subtle, horizontal) -->
             <div class="designer-pills">
-                <span class="designer-pill">📍 Satellite map</span>
-                <span class="designer-pill">💵 Instant pricing</span>
-                <span class="designer-pill">📋 24-hr quote</span>
-                <span class="designer-pill">⚡ 2–4 day install</span>
+                <span class="designer-pill">Satellite map</span>
+                <span class="designer-pill">Instant pricing</span>
+                <span class="designer-pill">24-hr quote</span>
+                <span class="designer-pill"> 2–4 day install</span>
             </div>
         </div>
     </section>
@@ -810,14 +970,11 @@
     <div>
       <div class="section-label">Mode</div>
       <div id="mode-toolbar">
-        <button class="mode-btn active" data-mode="draw">
-          <span class="mode-icon">✏️</span>Draw Fence
+        <button class="mode-btn active" data-mode="draw">Draw Fence
         </button>
-        <button class="mode-btn" data-mode="gate">
-          <span class="mode-icon">🚪</span>Add Gate
+        <button class="mode-btn" data-mode="gate">Add Gate
         </button>
-        <button class="mode-btn" data-mode="select">
-          <span class="mode-icon">🗑️</span>Delete
+        <button class="mode-btn" data-mode="select">Delete
         </button>
       </div>
     </div>
@@ -854,9 +1011,16 @@
   <!-- Actions -->
   <div id="panel-actions">
     <button class="action-btn" id="quote-btn">Get My Free Estimate →</button>
-    <button class="action-btn" id="share-btn">📋 Copy Share Link</button>
+    <button class="action-btn" id="share-btn">Copy Share Link</button>
     <button class="action-btn" id="clear-btn">Clear All</button>
   </div>
+  <footer class="designer-footer">
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=5943+Busiek+Rd,+Farmington,+MO+63640">5943 Busiek Rd, Farmington, MO 63640</a><br>
+    <a href="tel:+15732220021">(573) 222-0021</a><br>
+    <a href="warranty.html">3-Year Warranty</a><br>
+    <a href="https://www.facebook.com/LibertyFencing.SEMO/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    · <a href="https://www.instagram.com/liberty_fencing/" target="_blank" rel="noopener noreferrer">Instagram</a>
+  </footer>
 </div>
 
 <!-- Map -->
@@ -870,23 +1034,19 @@
 <div id="tutorial-overlay" class="hidden">
   <div id="tutorial-box">
     <div class="tut-step active">
-      <div class="tut-icon">🔍</div>
-      <h3>Search Your Address</h3>
+            <h3>Search Your Address</h3>
       <p>Type your property address in the search bar to navigate to your home on the map.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">🪵</div>
-      <h3>Choose Your Fence Type</h3>
+            <h3>Choose Your Fence Type</h3>
       <p>Pick a fence material and style from the panel. You'll need to choose one before you can start drawing.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">✏️</div>
-      <h3>Draw Your Fence</h3>
+            <h3>Draw Your Fence</h3>
       <p>Tap the map to place fence points along your property line. Tap <strong>Finish Segment</strong> when done with each section.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">💰</div>
-      <h3>Get Your Estimate</h3>
+            <h3>Get Your Estimate</h3>
       <p>We think pricing should be the easiest part of building a fence — that's why your estimate updates instantly, right here, before you ever pick up the phone. Tap <strong>Get My Free Estimate</strong> to connect with us!</p>
     </div>
     <div id="tutorial-dots">
@@ -981,54 +1141,83 @@ const CONFIG = {
   defaultZoom: 18,
 };
 
-// Defaults — overwritten by live prices from dashboard on load.
-// Empty until live prices load from the sheet. If the sheet fetch fails,
-// we show "Call for pricing" instead of guessing prices.
+// Live prices come from the Apps Script sheet. If that fetch fails,
+// fall back silently to prices.json (generated by build_prices.py).
 let FENCE_TYPES = {};
 let GATE_TYPES = {};
 
-// Load live prices from Google Sheet
+function applyPriceCatalog(fences, gates) {
+  if (Object.keys(fences).length > 0) FENCE_TYPES = fences;
+  if (Object.keys(gates).length > 0) GATE_TYPES = gates;
+  if (state.fenceType && !FENCE_TYPES[state.fenceType]) state.fenceType = Object.keys(FENCE_TYPES)[0];
+  if (state.gateType && !GATE_TYPES[state.gateType]) state.gateType = null;
+  if (typeof renderFenceTypeBtns === 'function') renderFenceTypeBtns();
+  if (typeof renderGateTypeBtns === 'function') renderGateTypeBtns();
+}
+
+function catalogFromSheetProducts(products) {
+  const fences = {};
+  const gates = {};
+  products.forEach(p => {
+    if (p.Category === 'gate') {
+      gates[p.ID] = {
+        label: p.Label,
+        price: Number(p['Price Per Ft']) || 0,
+        w: /double|drive/i.test(p.Label) ? 40 : 28,
+        h: 16,
+        fenceType: (p.FenceType || '').trim(),
+      };
+    } else {
+      fences[p.ID] = { label: p.Label, pricePerFt: Number(p['Price Per Ft']) || 0, color: p.Color || '#333', weight: 4, type: p.Type };
+    }
+  });
+  return { fences, gates };
+}
+
+async function loadFallbackPrices() {
+  const r = await fetch('prices.json');
+  if (!r.ok) throw new Error('prices.json HTTP ' + r.status);
+  const data = await r.json();
+  const fences = {};
+  const gates = {};
+  Object.values(data.fences || {}).forEach(f => {
+    fences[f.id] = {
+      label: f.label,
+      pricePerFt: Number(f.price_per_ft) || 0,
+      color: f.color || '#333',
+      weight: 4,
+      type: f.type,
+    };
+  });
+  Object.values(data.gates || {}).forEach(g => {
+    gates[g.id] = {
+      label: g.label,
+      price: Number(g.price) || 0,
+      w: /double|drive/i.test(g.label) ? 40 : 28,
+      h: 16,
+      fenceType: (g.fence_type || '').trim(),
+    };
+  });
+  if (Object.keys(fences).length === 0) throw new Error('prices.json has no fences');
+  applyPriceCatalog(fences, gates);
+}
+
 (async function loadLivePrices() {
   try {
-    const r = await fetch(CONFIG.webhookUrl + '?action=products');
+    const r = await fetch(CONFIG.webhookUrl + '?action=products', { signal: AbortSignal.timeout(12000) });
+    if (!r.ok) throw new Error('live pricing HTTP ' + r.status);
     const data = await r.json();
-    if (!data.products || data.products.length === 0) {
-      console.warn('No products returned from sheet — showing "Call for pricing"');
-      return;
-    }
-    const fences = {};
-    const gates = {};
-    data.products.forEach(p => {
-      if (p.Category === 'gate') {
-        gates[p.ID] = {
-          label: p.Label,
-          price: Number(p['Price Per Ft']) || 0,
-          w: /double|drive/i.test(p.Label) ? 40 : 28,
-          h: 16,
-          fenceType: (p.FenceType || '').trim(),
-        };
-      } else {
-        fences[p.ID] = { label: p.Label, pricePerFt: Number(p['Price Per Ft']) || 0, color: p.Color || '#333', weight: 4, type: p.Type };
-      }
-    });
-    if (Object.keys(fences).length > 0) FENCE_TYPES = fences;
-    if (Object.keys(gates).length > 0) GATE_TYPES = gates;
-    // If a previously-chosen type no longer exists, fall back to the first available.
-    // Leave state.fenceType alone if it's still unset (null) — the user hasn't chosen yet.
-    if (state.fenceType && !FENCE_TYPES[state.fenceType]) state.fenceType = Object.keys(FENCE_TYPES)[0];
-    if (state.gateType && !GATE_TYPES[state.gateType]) state.gateType = null;
-    // Re-render the type buttons with live prices
-    if (typeof renderFenceTypeBtns === 'function') renderFenceTypeBtns();
-    if (typeof renderGateTypeBtns === 'function') renderGateTypeBtns();
+    if (!data.products || !data.products.length) throw new Error('no products');
+    const { fences, gates } = catalogFromSheetProducts(data.products);
+    if (Object.keys(fences).length === 0) throw new Error('no fence products');
+    applyPriceCatalog(fences, gates);
   } catch (e) {
-    // Live prices failed to load — show user-visible banner + log error
-    console.error('Live prices failed:', e);
-    const banner = document.createElement('div');
-    banner.id = 'pricing-error-banner';
-    banner.style.cssText = 'background:#fff3cd;color:#856404;padding:12px;border-radius:6px;margin-bottom:12px;font-size:0.85rem;border:1px solid #ffeeba;';
-    banner.innerHTML = '<b>Live pricing unavailable.</b> Estimates will show "Call for pricing" until we reconnect. Call <a href="tel:573-222-0021" style="color:#856404;text-decoration:underline;">573-222-0021</a> for a quote.';
-    const panel = document.getElementById('panel-scroll') || document.body;
-    if (panel) panel.insertBefore(banner, panel.firstChild);
+    console.warn('Live prices unavailable, using prices.json', e);
+    try {
+      await loadFallbackPrices();
+    } catch (err) {
+      console.error('Fallback prices failed', err);
+    }
   }
 })();
 
@@ -1432,8 +1621,8 @@ function renderGateTypeBtns() {
     const btn = document.createElement('button');
     btn.className = 'gate-type-btn' + (key === state.gateType ? ' active' : '');
     btn.dataset.gate = key;
-    const icon = /double|drive/i.test(cfg.label) ? '🏗️' : '🚪';
-    btn.innerHTML = `<span class="gate-icon">${icon}</span>${cfg.label}<br><small>$${cfg.price.toLocaleString()}</small>`;
+    const icon = '';
+    btn.innerHTML = `${cfg.label}<br><small>$${cfg.price.toLocaleString()}</small>`;
     btn.addEventListener('click', () => {
       state.gateType = key;
       document.querySelectorAll('.gate-type-btn').forEach(b => b.classList.remove('active'));
@@ -1874,9 +2063,9 @@ window.initMap = function () {
     const success = document.createElement('div');
     success.className = 'success-box';
     success.innerHTML = submitFailed
-      ? `<div class="success-icon">⚠️</div><h3>Couldn't send your design</h3>
+      ? `<h3>Couldn't send your design</h3>
          <p>Looks like a connection issue on our end, ${name.split(' ')[0]}. Please call us directly so we don't lose your info: <a href="tel:${CONFIG.businessPhone}">${CONFIG.businessPhone}</a>.</p>`
-      : `<div class="success-icon">✅</div><h3>We've got your design!</h3>
+      : `<div class="success-icon"></div><h3>We've got your design!</h3>
          <p>Thanks, ${name.split(' ')[0]}! We'll reach out to ${phone} shortly to schedule your free on-site estimate.<br><br>
          Questions? Call us at <a href="tel:${CONFIG.businessPhone}">${CONFIG.businessPhone}</a>.</p>`;
     document.querySelector('.modal-box').appendChild(success);
@@ -1916,5 +2105,10 @@ window.initMap = function () {
         }
     });
     </script>
+    <nav class="mobile-action-bar" aria-label="Quick actions">
+        <a class="bar-call" href="tel:+15732220021">Call</a>
+        <a class="bar-text" href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">Text a Photo</a>
+        <a class="bar-design" href="fence-designer.html">Design My Fence</a>
+    </nav>
 </body>
 </html>
